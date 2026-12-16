@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Расписание — ФОРМА</title>
+<meta name="description" content="Недельное расписание групповых занятий фитнес-клуба «ФОРМА» с онлайн-записью.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="header"><div class="wrap header__in">
+  <a class="logo" href="index.html" aria-label="ФОРМА — на главную"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ff5b2e"/><path d="M8 20h24" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="9" y="13" width="5" height="14" rx="2" fill="#15171c"/><rect x="26" y="13" width="5" height="14" rx="2" fill="#15171c"/></svg>ФОРМА</a>
+  <nav class="nav" aria-label="Основное меню"><ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li><li><a class="nav__link" href="about.html">О клубе</a></li><li class="has-sub"><button class="nav__link" type="button" aria-expanded="false" aria-haspopup="true">Услуги <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 4l4 4 4-4"/></svg></button><ul class="sub"><li><a href="services.html">Все услуги</a></li><li><a href="services.html#gym">Тренажёрный зал</a></li><li><a href="services.html#group">Групповые программы</a></li><li><a href="services.html#prices">Абонементы и цены</a></li><li><a href="services.html#calc">Калькулятор абонемента</a></li></ul></li><li><a class="nav__link" href="schedule.html" aria-current="page">Расписание</a></li><li><a class="nav__link" href="gallery.html">Галерея</a></li><li><a class="nav__link" href="contacts.html">Контакты</a></li>
+    <li><a class="btn btn--mobile" href="#" data-book>Записаться</a></li></ul></nav>
+  <a class="btn btn--pulse" href="#" data-book>Записаться</a>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span></button>
+</div></header>
+<main id="main">
+<section class="page-head" style="--c:var(--coral)"><div class="wrap">
+  <ol class="crumbs"><li><a href="index.html">Главная</a></li><li aria-current="page">Расписание</li></ol>
+  <h1 class="rise">Расписание занятий</h1><p class="rise">Нажмите на занятие, чтобы записаться. Фильтр подсветит нужное направление.</p>
+</div></section>
+<section class="band"><div class="wrap">
+  <div class="filters reveal" role="group" aria-label="Фильтр по направлению"><button class="filter" type="button" data-filter="all" aria-pressed="true">Все</button><button class="filter" type="button" data-filter="power" aria-pressed="false">Функционалка</button><button class="filter" type="button" data-filter="yoga" aria-pressed="false">Йога-флоу</button><button class="filter" type="button" data-filter="box" aria-pressed="false">Бокс</button><button class="filter" type="button" data-filter="cycle" aria-pressed="false">Сайклинг</button><button class="filter" type="button" data-filter="pool" aria-pressed="false">Аквааэробика</button></div>
+  <div class="table-wrap reveal"><table class="sched">
+    <caption>Таблица 3. Групповые занятия на неделю (33 занятий; на телефоне таблицу можно листать вбок)</caption>
+    <thead><tr><th scope="col">Время</th><th scope="col">Пн</th><th scope="col">Вт</th><th scope="col">Ср</th><th scope="col">Чт</th><th scope="col">Пт</th><th scope="col">Сб</th><th scope="col">Вс</th></tr></thead>
+    <tbody><tr><th scope="row">07:00</th><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, понедельник 07:00">Йога-флоу<small>Студия · А. Серикова</small></button></td><td><button class="cls k-cycle" type="button" data-type="cycle" data-book="Сайклинг" data-slot="Сайклинг, вторник 07:00">Сайклинг<small>Сайкл-студия · Д. Орлов</small></button></td><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, среда 07:00">Йога-флоу<small>Студия · А. Серикова</small></button></td><td><button class="cls k-cycle" type="button" data-type="cycle" data-book="Сайклинг" data-slot="Сайклинг, четверг 07:00">Сайклинг<small>Сайкл-студия · Д. Орлов</small></button></td><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, пятница 07:00">Йога-флоу<small>Студия · А. Серикова</small></button></td><td></td><td></td></tr><tr><th scope="row">09:00</th><td><button class="cls k-pool" type="button" data-type="pool" data-book="Бассейн" data-slot="Аквааэробика, понедельник 09:00">Аквааэробика<small>Бассейн · О. Ким</small></button></td><td></td><td><button class="cls k-pool" type="button" data-type="pool" data-book="Бассейн" data-slot="Аквааэробика, среда 09:00">Аквааэробика<small>Бассейн · О. Ким</small></button></td><td></td><td><button class="cls k-pool" type="button" data-type="pool" data-book="Бассейн" data-slot="Аквааэробика, пятница 09:00">Аквааэробика<small>Бассейн · О. Ким</small></button></td><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, суббота 09:00">Йога-флоу<small>Студия · А. Серикова</small></button></td><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, воскресенье 09:00">Йога-флоу<small>Студия · А. Серикова</small></button></td></tr><tr><th scope="row">11:00</th><td></td><td><button class="cls k-power" type="button" data-type="power" data-book="Функциональный тренинг" data-slot="Функционалка, вторник 11:00">Функционалка<small>Зал 2 · Д. Орлов</small></button></td><td></td><td><button class="cls k-power" type="button" data-type="power" data-book="Функциональный тренинг" data-slot="Функционалка, четверг 11:00">Функционалка<small>Зал 2 · Д. Орлов</small></button></td><td></td><td><button class="cls k-pool" type="button" data-type="pool" data-book="Бассейн" data-slot="Аквааэробика, суббота 11:00">Аквааэробика<small>Бассейн · О. Ким</small></button></td><td><button class="cls k-pool" type="button" data-type="pool" data-book="Бассейн" data-slot="Аквааэробика, воскресенье 11:00">Аквааэробика<small>Бассейн · О. Ким</small></button></td></tr><tr><th scope="row">18:00</th><td><button class="cls k-power" type="button" data-type="power" data-book="Функциональный тренинг" data-slot="Функционалка, понедельник 18:00">Функционалка<small>Зал 2 · Д. Орлов</small></button></td><td><button class="cls k-box" type="button" data-type="box" data-book="Бокс" data-slot="Бокс, вторник 18:00">Бокс<small>Ринг · Т. Ахметов</small></button></td><td><button class="cls k-power" type="button" data-type="power" data-book="Функциональный тренинг" data-slot="Функционалка, среда 18:00">Функционалка<small>Зал 2 · Д. Орлов</small></button></td><td><button class="cls k-box" type="button" data-type="box" data-book="Бокс" data-slot="Бокс, четверг 18:00">Бокс<small>Ринг · Т. Ахметов</small></button></td><td><button class="cls k-cycle" type="button" data-type="cycle" data-book="Сайклинг" data-slot="Сайклинг, пятница 18:00">Сайклинг<small>Сайкл-студия · Д. Орлов</small></button></td><td><button class="cls k-box" type="button" data-type="box" data-book="Бокс" data-slot="Бокс, суббота 18:00">Бокс<small>Ринг · Т. Ахметов</small></button></td><td></td></tr><tr><th scope="row">19:30</th><td><button class="cls k-box" type="button" data-type="box" data-book="Бокс" data-slot="Бокс, понедельник 19:30">Бокс<small>Ринг · Т. Ахметов</small></button></td><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, вторник 19:30">Йога-флоу<small>Студия · А. Серикова</small></button></td><td><button class="cls k-cycle" type="button" data-type="cycle" data-book="Сайклинг" data-slot="Сайклинг, среда 19:30">Сайклинг<small>Сайкл-студия · Д. Орлов</small></button></td><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, четверг 19:30">Йога-флоу<small>Студия · А. Серикова</small></button></td><td><button class="cls k-box" type="button" data-type="box" data-book="Бокс" data-slot="Бокс, пятница 19:30">Бокс<small>Ринг · Т. Ахметов</small></button></td><td><button class="cls k-power" type="button" data-type="power" data-book="Функциональный тренинг" data-slot="Функционалка, суббота 19:30">Функционалка<small>Зал 2 · Д. Орлов</small></button></td><td><button class="cls k-cycle" type="button" data-type="cycle" data-book="Сайклинг" data-slot="Сайклинг, воскресенье 19:30">Сайклинг<small>Сайкл-студия · Д. Орлов</small></button></td></tr><tr><th scope="row">21:00</th><td><button class="cls k-cycle" type="button" data-type="cycle" data-book="Сайклинг" data-slot="Сайклинг, понедельник 21:00">Сайклинг<small>Сайкл-студия · Д. Орлов</small></button></td><td><button class="cls k-pool" type="button" data-type="pool" data-book="Бассейн" data-slot="Аквааэробика, вторник 21:00">Аквааэробика<small>Бассейн · О. Ким</small></button></td><td><button class="cls k-box" type="button" data-type="box" data-book="Бокс" data-slot="Бокс, среда 21:00">Бокс<small>Ринг · Т. Ахметов</small></button></td><td><button class="cls k-pool" type="button" data-type="pool" data-book="Бассейн" data-slot="Аквааэробика, четверг 21:00">Аквааэробика<small>Бассейн · О. Ким</small></button></td><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, пятница 21:00">Йога-флоу<small>Студия · А. Серикова</small></button></td><td></td><td><button class="cls k-yoga" type="button" data-type="yoga" data-book="Йога" data-slot="Йога-флоу, воскресенье 21:00">Йога-флоу<small>Студия · А. Серикова</small></button></td></tr></tbody>
+  </table></div>
+  <p class="note" style="margin-top:14px">Длительность: йога и функциональный тренинг — 50–60 мин, бокс — 75 мин, сайклинг — 45 мин, аквааэробика — 45 мин.</p>
+</div></section>
+
+<section class="band band--card"><div class="wrap media">
+  <div class="reveal from-left">
+    <h2>Правила посещения групповых занятий</h2>
+    <ul class="ticks">
+      <li>Приходите за 10 минут до начала — разминка начинается вовремя</li>
+      <li>Запись открывается за 7 дней и закрывается за 2 часа до занятия</li>
+      <li>Опоздание больше чем на 10 минут — тренер вправе не допустить</li>
+      <li>На сайклинг и бокс берите полотенце и воду</li>
+    </ul>
+  </div>
+  <picture class="reveal zoom"><source type="image/webp" srcset="img/gal-3-600.webp 600w, img/gal-3-1200.webp 1200w" sizes="(max-width: 1024px) 100vw, 45vw"><img src="img/gal-3-600.jpg" srcset="img/gal-3-600.jpg 600w, img/gal-3-1200.jpg 1200w" sizes="(max-width: 1024px) 100vw, 45vw" width="1200" height="800" alt="Иллюстрация: групповое занятие йогой, четыре участника на ковриках" loading="lazy" decoding="async"></picture>
+</div></section>
+
+</main>
+<footer class="footer"><div class="wrap">
+  <div class="footer__grid">
+    <div><a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ff5b2e"/><path d="M8 20h24" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="9" y="13" width="5" height="14" rx="2" fill="#15171c"/><rect x="26" y="13" width="5" height="14" rx="2" fill="#15171c"/></svg>ФОРМА</a><p>Фитнес-клуб для тех, кто тренируется регулярно: зал, бассейн, единоборства и групповые программы под одной крышей.</p></div>
+    <div><h3>Разделы</h3><ul><li><a href="index.html">Главная</a></li><li><a href="about.html">О клубе</a></li><li><a href="services.html">Услуги</a></li><li><a href="schedule.html">Расписание</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul></div>
+    <div><h3>Услуги</h3><ul><li><a href="services.html#gym">Тренажёрный зал</a></li><li><a href="services.html#group">Групповые программы</a></li><li><a href="services.html#prices">Абонементы и цены</a></li><li><a href="services.html#calc">Калькулятор абонемента</a></li></ul></div>
+    <div><h3>Контакты</h3><ul><li>ул. Спортивная, 12</li><li><a href="tel:+77000000012">+7 700 000 00 12</a></li><li><a href="mailto:hello@forma.example">hello@forma.example</a></li><li>Ежедневно 06:30–23:00</li></ul></div>
+  </div>
+  <div class="footer__bottom"><span>© <span data-year>2026</span> Фитнес-клуб «ФОРМА». Учебный проект: клуб, люди и цены вымышлены.</span><span>Панихин Н.А., группа cs-404</span></div>
+</div></footer>
+<button class="to-top" type="button" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 15l7-7 7 7"/></svg></button>
+<dialog id="booking" aria-labelledby="bk-title"><div class="dlg__in">
+  <button class="dlg__close" type="button" aria-label="Закрыть">×</button>
+  <h2 id="bk-title" style="font-size:28px">Пробная тренировка</h2>
+  <p class="note dlg-slot" aria-live="polite"></p>
+  <form class="form" data-validate novalidate>
+    <div class="field"><label for="bk-name">Имя <span class="req">*</span></label><input id="bk-name" name="name" autocomplete="name" required><span class="err" data-err="name"></span></div>
+    <div class="field"><label for="bk-phone">Телефон <span class="req">*</span></label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 700 000 00 00" required><span class="err" data-err="phone"></span></div>
+    <div class="field"><label for="bk-dir">Направление <span class="req">*</span></label><select id="bk-dir" name="direction" required><option value="">Выберите…</option><option>Тренажёрный зал</option><option>Йога</option><option>Бокс</option><option>Сайклинг</option><option>Бассейн</option><option>Функциональный тренинг</option></select><span class="err" data-err="direction"></span></div>
+    <div class="field"><label for="bk-date">Дата <span class="req">*</span></label><input id="bk-date" name="date" type="date" required><span class="err" data-err="date"></span></div>
+    <label class="check"><input type="checkbox" name="agree" required> Согласен на обработку персональных данных</label><span class="err" data-err="agree"></span>
+    <button class="btn" type="submit">Отправить заявку</button>
+  </form>
+  <div class="ok" role="status"></div>
+</div></dialog>
+<script src="js/main.js"></script>
+</body>
+</html>
